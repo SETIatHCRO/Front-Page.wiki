@@ -4,7 +4,7 @@ Current Site Configuration
 
 Observations
 
-Software
+[Software](https://github.com/SETIatHCRO/ata_docs/wiki/Software)
 
 Hardware
 
