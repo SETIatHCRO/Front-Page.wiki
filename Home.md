@@ -1,4 +1,12 @@
-Welcome to the ata_docs wiki!
+Welcome to the ATA Documentation Wiki!
+
+Current Site Configuration
+
+Observations
+
+Software
+
+Hardware
 
 Rule #5: One link - One file.
 
