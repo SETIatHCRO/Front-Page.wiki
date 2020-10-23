@@ -1,5 +1,7 @@
 Welcome to the ATA Documentation Wiki!
 
+Table of Contents:
+
 Current Site Configuration
 
 Observations
