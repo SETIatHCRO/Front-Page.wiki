@@ -3,3 +3,5 @@
 [Observing script](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=Observing%20script#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1E7NNgGfv4IAKwV74h3xVGJjgQnCWItiB%26export%3Ddownload)
 
 [IF attemplifier tuning](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=Attemplifier%20tunning#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1RlCpJ6YIzw2uWNfrejo_rqg1zLfPpxVN%26export%3Ddownload)
+
+[Post processing](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=Post%20processing#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1tkCCIHqjh567Vu_9GsTqIiAHGihvbyGM%26export%3Ddownload)
