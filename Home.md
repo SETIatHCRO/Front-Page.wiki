@@ -5,7 +5,7 @@
 
 Current Site Configuration
 
-## Observations
+Observations
 
 [Software](https://github.com/SETIatHCRO/ata_docs/wiki/Software)
 
