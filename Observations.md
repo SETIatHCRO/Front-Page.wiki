@@ -1,6 +1,6 @@
-# REDIS database key/value pairs
-REDIS is an in-memory NoSQL database that hosts the telescope status necessary for observing.
-[Key/value pairs](https://docs.google.com/spreadsheets/d/19CvOnVGOdJdr6jMpAwOMRX8KCvVqBXTtADp__n5dTZ8/edit?usp=sharing)
+# REDIS
+REDIS is an in-memory NoSQL database that hosts the telescope status necessary for observing (see [this](https://redis.io/) for more info).
+The key/value pairs are structured under a given protocol and are listed [here](https://docs.google.com/spreadsheets/d/19CvOnVGOdJdr6jMpAwOMRX8KCvVqBXTtADp__n5dTZ8/edit?usp=sharing).
 
 # Algorithm flowcharts
 
