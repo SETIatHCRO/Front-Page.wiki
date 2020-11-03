@@ -1,3 +1,6 @@
+# REDIS database key/value pairs
+[Key/value pairs](https://docs.google.com/spreadsheets/d/19CvOnVGOdJdr6jMpAwOMRX8KCvVqBXTtADp__n5dTZ8/edit?usp=sharing)
+
 # Algorithm flowcharts
 
 [Observing script](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=Observing%20script#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1E7NNgGfv4IAKwV74h3xVGJjgQnCWItiB%26export%3Ddownload)
