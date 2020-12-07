@@ -1,4 +1,4 @@
-# Observing campaign
+# Backends + observing campaign
 Follow this link for a detailed description:
 https://docs.google.com/document/d/1Hv7AMft9TQOU0fQUO90cb1UNMAHEHjD6Y4JeBgQTKR0/edit
 
